@@ -101,7 +101,7 @@ const AvailableProduct = () => {
     <div className="page-wrapper">
       <ProfileLeft />
       <div className="product-page">
-        <h2 className="page-title">สินค้าที่พร้อมขาย</h2>
+        <h2 className="page-title">สินค้าของฉัน</h2>
         <div className="product-grid">
           {products.length > 0 ? (
             products.map((product) => (

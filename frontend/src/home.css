@@ -12,23 +12,27 @@ body {
   .products-home {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-    gap: 20px;
+    gap: 30px;
   }
   
   .product-card-home {
-    border: 1px solid #ddd;
+    border: 1px solid #ffffff;
     background-color: #fff;
     border-radius: 20px;
-    padding: 10px;
+    padding: 15px;
     text-align: center;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+    width: 200px;
+    margin-top: 5%;
+    font-size: 18px;
   }
   
   .product-card-home img {
-    width: 180px;
+    width: 200px;
     height: 20vh;
     border-radius: 20px;
     object-fit: cover;
-    margin-top:3%; 
+    margin-top:1%; 
   }
   .product-card-home {
     transition: transform 0.2s ease, box-shadow 0.2s ease;
@@ -53,7 +57,7 @@ body {
     border-radius: 10px; /* มุมโค้ง */
     overflow: hidden; /* ซ่อนส่วนเกิน */
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* เพิ่มเงา */
-    margin-top: 20px;
+    margin-top: 30px;
   }
   
   .banner1 img,
@@ -102,10 +106,11 @@ body {
     border-radius: 20px;
     font-size: 14px;
     font-weight: 600;
+    font-family: 'Prompt', 'Kanit', sans-serif; /* เปลี่ยนฟอนต์ตรงนี้ */
     cursor: pointer;
     transition: all 0.3s ease;
     background-color: #f0f0f0;
-    color: #333;
+    color: #272727;
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
   }
   
@@ -120,10 +125,19 @@ body {
   }
   
   /* สีปุ่มแต่ละหมวด */
-  .category-0 { background-color: #ffe0f0; }
-  .category-1 { background-color: #e0f7fa; }
-  .category-2 { background-color: #e8f5e9; }
-  .category-3 { background-color: #fff3e0; }
-  .category-4 { background-color: #ede7f6; }
-  .category-5 { background-color: #fce4ec; }
+  .category-0 { background-color: #fcd7ea; }
+  .category-1 { background-color: #c1f4fa; }
+  .category-2 { background-color: #d4fcd7; }
+  .category-3 { background-color: #f9e4c2; }
+  .category-4 { background-color: #e4d2ff; }
+  .category-5 { background-color: #fbd6e2; }
+  
+  .product-card-home a {
+    text-decoration: none;       /* ไม่มีขีดเส้นใต้ */
+    color: #007aff;              /* สีน้ำเงิน */
+  }
+  
+  .product-card-home a:visited {
+    color: #007bff;              /* คงสีน้ำเงินไว้แม้กดแล้ว */
+  }
   

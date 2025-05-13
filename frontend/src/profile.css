@@ -1,4 +1,4 @@
-
+@import url('https://fonts.googleapis.com/css2?family=kanit:wght@400;700&display=swap');
 .profile-page {
     display: flex;
     height: 100vh;
@@ -31,7 +31,7 @@
     border-radius: 50px;
     background-color: #ffffff;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-    margin-top: 10%;
+    margin-top: 175px;
     margin-left: 34%;
   }
   
@@ -57,7 +57,10 @@
   .upload-section input {
     margin-right: 10px;
   }
-  
+  .upload-section button {
+    font-family: 'Prompt', 'Kanit', sans-serif; 
+  }
+
   .qr-image img {
     margin-top: 20px;
     margin-left: 90px;

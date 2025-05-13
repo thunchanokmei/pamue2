@@ -4,6 +4,7 @@ import "./topbar.css"; // นำเข้าไฟล์ CSS
 import logo from "./image/hometoplogo.png"; // โลโก้
 import wishlistIcon from "./image/wishlist.png"; // ไอคอน Wish List
 import profileIcon from "./image/profile.png"; // ไอคอน Profile
+import searchIcon from "./image/search.png"; // ไอคอน Search
 
 const SearchBar = ({ onSearch }) => {
   
@@ -24,6 +25,7 @@ const SearchBar = ({ onSearch }) => {
 
       {/* Center Section: Search Bar */}
       <div className="topbar-center">
+        <img src={searchIcon} alt="Search" className="search-icon" />
         <input
           type="text"
           className="topbar-search"

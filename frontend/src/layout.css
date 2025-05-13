@@ -6,11 +6,11 @@ body {
   width: 80%;
   max-height: fit-content;
   padding: 15px;
-  border: 1px solid #dcdcdc; /* กรอบรอบกล่อง */
+  border: 1px solid #ffffff; /* กรอบรอบกล่อง */
   border-radius: 50px; /* มุมโค้งมน */
   background-color: #ffffff; /* สีพื้นหลังของกล่อง */
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* เพิ่มเงา */
-  margin-top: 160px;
+  margin-top: 175px;
   margin-left: 30px;
   margin-bottom: 30px;
   text-align: center; /* จัดให้อยู่ตรงกลาง */

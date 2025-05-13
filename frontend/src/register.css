@@ -3,8 +3,8 @@ hyml,body {
     padding: 0;
     height: 100%;
 }
-body{
-    background-image: url('image/background.jpg');
+body-register{
+    background-image: url('image/background.jpg')!important;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;

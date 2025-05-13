@@ -2,7 +2,7 @@
 
 body {
   font-family: 'Kanit', sans-serif;
-  background-color: #f7f9fc;
+  background-color: #ffffff !important;
   margin: 0;
   padding: 0;
 }
@@ -12,19 +12,33 @@ body {
   justify-content: center;
   gap: 40px;
   padding: 150px 40px;
+  margin-top: 2%;
 }
-
-.checkout-left,
-.checkout-right {
+.checkout-right{
   background-color: #ffffff;
+  border: #adadad 1px solid;
   border-radius: 20px;
   padding: 30px;
   width: 45%;
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
 }
-
-.checkout-left img,
+.checkout-left{
+  background-color: #ffffff;
+  border: #adadad 1px solid;
+  border-radius: 20px;
+  padding: 30px;
+  width: 45%;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
 .checkout-right img {
+  width: 400px;
+  margin-left: 21%;
+  margin-top: 5%;
+  border-radius: 20px;
+  
+}
+  
+.checkout-left img {
   width: 100%;
   max-width: 300px;
   border-radius: 12px;
@@ -71,6 +85,7 @@ body {
   max-width: 300px;
   border-radius: 8px;
   border: 1px solid #ccc;
+  margin-top: 10%;
 }
 
 .confirm-payment-button {
